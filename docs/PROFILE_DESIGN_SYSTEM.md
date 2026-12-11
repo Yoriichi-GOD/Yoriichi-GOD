@@ -1,5 +1,9 @@
 # The Engineering Archive
 
+## December refresh
+
+The 11 December 2026 refresh keeps this visual system and expands the project sequence to nine: Lava Labs, SatQuery AI, AEGIS, STEPLOCK, Warscythe, REGULENS, REFLEX, GhostTrace and SatQuery Flood Lab. A compact native Markdown achievement table follows the identity and introduction. Each project keeps paired desktop/mobile artwork and a complete original screenshot link. REGULENS is now public. The original six-project plan below documents the October design checkpoint.
+
 Saishreek Singh / Yoriichi-GOD. An original personal identity composed for GitHub's real Markdown constraints. The person is the organizing idea; the projects keep their own identities.
 
 ## Direction

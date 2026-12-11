@@ -298,4 +298,4 @@ if __name__=='__main__':
     hero();hero(True)
     for p in PROJECTS:plate(p);plate(p,True)
     identities()
-    print('Authored 22 self-contained SVG assets. All display glyphs are outlines.')
+    print('Authored 28 self-contained SVG assets. All display glyphs are outlines.')

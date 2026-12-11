@@ -9,17 +9,17 @@ I’m **Saishreek Singh**, a founder and engineer building across artificial int
 
 ## Achievements & selections
 
-| Recognition | Event | Project / context |
-| :--- | :--- | :--- |
-| **Global Nominee** | NASA Space Apps Challenge 2026 | **Lava Labs** · Earth System Trend Detective |
-| **2nd place** | YMCA CYPHER 2026 | **STEPLOCK** · visual procedure assurance |
-| **2nd place** | Digiweek 2026 | Team achievement |
-| **Top 8** | Clash of Commits 2026 · VIT Chennai | December offline hackathon |
-| **4th place** | Jaypee Hackathon 2026 | Agentic AI hackathon |
-| **12th place** | Multimodal AI Hackathon 2026 | Multimodal engineering |
-| **Gold** | World Robot Olympiad India 2022 | Robotics |
-| **Accepted** | ETHChiangmai & Longevity Hackathon 2026 · Thailand | Acceptance received 11 December 2026 |
-| **Team accepted** | DevNexus 2.0 | Acceptance received 23 November 2026 |
+| Recognition | Event / project |
+| :--- | :--- |
+| **Global Nominee** | NASA Space Apps Challenge 2026 · **Lava Labs** |
+| **2nd place** | YMCA CYPHER 2026 · **STEPLOCK** |
+| **2nd place** | Digiweek 2026 |
+| **Top 8** | Clash of Commits 2026 · VIT Chennai |
+| **4th place** | Jaypee Hackathon 2026 |
+| **12th place** | Multimodal AI Hackathon 2026 |
+| **Gold** | World Robot Olympiad India 2022 |
+| **Accepted** | ETHChiangmai & Longevity Hackathon 2026 · Thailand |
+| **Team accepted** | DevNexus 2.0 |
 
 [Achievement record and source notes](docs/ACHIEVEMENTS.md). Awards, placements, nominations and acceptance are listed at their respective stages.
 

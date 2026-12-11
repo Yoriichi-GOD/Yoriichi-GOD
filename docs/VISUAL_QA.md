@@ -1,5 +1,15 @@
 # Visual QA and closure record
 
+## 11 December 2026 refresh
+
+Published the nine-project archive and checked the live GitHub profile at 1280px and 390px. The new Lava Labs, AEGIS and STEPLOCK images loaded, with `picture` selecting the corresponding 800px mobile SVG sources at phone width. DOM checks reported no page-wide horizontal overflow at either width. The achievement table was then reduced to two columns for a narrower reading path. Existing native text and the nine complete original screenshot links remain accessible outside the artwork.
+
+The local audit passed 39 README file references (37 unique), all 18 project SVG parses and embedded-image checks, screenshot decoding/dimensions and whitespace checks. [Hashes and scope](REFRESH_2026_12_11.json). No product, model or physical-validation tests were rerun.
+
+The Devfolio README was saved through its existing editor. Its server rejected the first expanded version with HTTP 422 because the README exceeded 5,000 characters. The final version is 4,975 characters, preserves the nine achievements, and adds the separate Lava Labs/SatQuery descriptions, AEGIS, expanded supporting projects and three actual screenshots. The empty short bio also required a valid string; a 96-character professional bio was supplied. The successful save returned HTTP 200. A fresh editor visit retained the exact 4,975-character value; the public page subsequently displayed the new projects, ETHChiangmai acceptance and all three loaded images. A 390px DOM check found no page-wide overflow. Browser viewport emulation does not establish behavior in the native Devfolio mobile app.
+
+Local browser captures are retained under ignored `.review/`. No email bodies, private identifiers or RSVP tokens were added to the public source.
+
 **27 October 2026 — published and verified on the live GitHub profile.**
 
 ## Mobile correction after publication
