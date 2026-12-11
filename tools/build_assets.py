@@ -150,7 +150,7 @@ def lineage(x,y,w,h):
     return s
 
 PROJECTS=[
- dict(slug='lavalabs',num='01',title=['LAVA LABS'],category='EARTH SYSTEM RESEARCH',line=['Follow the trend.','Inspect the terrain.'],accent='#C77A62',file='asset:assets/projects/lavalabs-ui.jpg',crop=None,caption='ACTUAL UI / NASA POWER MODEL CELLS',status='NASA SPACE APPS / GLOBAL NOMINEE',full_ui=True),
+ dict(slug='lavalabs',num='01',title=['LAVA LABS'],category='EARTH SYSTEM RESEARCH',line=['Follow the trend.','Inspect the terrain.'],accent='#C77A62',file='asset:assets/projects/lavalabs-ui.jpg',crop=None,caption='ACTUAL UI / 3D TERRAIN + RGB + QUERY',status='NASA SPACE APPS / GLOBAL NOMINEE',full_ui=True),
  dict(slug='satquery',num='02',title=['SATQUERY AI'],category='EARTH OBSERVATION',line=['Ask about Earth.','Inspect the answer.'],accent='#748AAE',file='satquery.png',crop=None,caption='PREDICTED WATER / ACTUAL OUTPUT',status='LOCAL RESEARCH PROTOTYPE',full_ui=True),
  dict(slug='aegis',num='03',title=['AEGIS'],category='AGENT ACTION CONTROL',line=['Let agents reason.','Make actions earn trust.'],accent='#A69BC3',file='asset:assets/projects/aegis-ui.png',crop=None,caption='ACTUAL QWEN RUN / FICTIONAL TOOLS',status='LOCAL GATEWAY / RECORDED WEB PREVIEW',full_ui=True),
  dict(slug='steplock',num='04',title=['STEPLOCK'],category='PROCEDURE ASSURANCE',line=['Catch the wrong move.','Keep the source frame.'],accent='#C9A56C',file='asset:assets/projects/steplock-ui.png',crop=None,caption='ACTUAL UI / SYNTHETIC FIXTURE',status='CYPHER 2026 / SECOND PLACE',full_ui=True),

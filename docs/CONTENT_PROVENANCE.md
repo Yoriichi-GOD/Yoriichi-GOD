@@ -10,7 +10,7 @@ New screenshot inputs:
 
 | Asset | Source and treatment |
 | --- | --- |
-| `lavalabs-ui.jpg` | Fresh capture of the loaded public Nepal investigation, 11 December 2026, 1111 × 720. NASA POWER / MERRA-2 data; no image editing. Local source copied byte-for-byte into the profile and LavaLabs README. |
+| `lavalabs-ui.jpg` | Fresh 1280 × 720 capture of the local LavaLabs Terrain & flood workspace, 11 December 2026. Syapru Besi 3D DSM, 27 August Sentinel-2 RGB and a contextual roads/buildings query appear together. Replaces the earlier NASA trend screenshot. Copied byte-for-byte into the profile and LavaLabs README; no image editing. |
 | `aegis-ui.png` | Public AEGIS `docs/github/screenshots/02_local_operator.png`, 1152 × 1129. Actual completed Qwen run, fictional records/tools, restored receipt and chain verification. Existing capture manifest provides the source hash. |
 | `steplock-ui.png` | Public STEPLOCK `screenshots/readme/studio-native.png`, 1920 × 1080. Actual browser capture of the REQUIEM UI on visibly watermarked synthetic fixture pixels. Existing project capture provenance applies. |
 

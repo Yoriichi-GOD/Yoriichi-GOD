@@ -1,5 +1,9 @@
 # Visual QA and closure record
 
+## Terrain screenshot replacement — 11 December 2026
+
+Replaced the Lava Labs trend screenshot with a fresh 1280 × 720 Terrain & flood capture showing the 3D DSM, complete RGB observation and contextual query together. The local query completed with two tools, reporting 3.61 ha of water candidates, one building intersection and 87.4 m of road intersections. The LavaLabs optical-panel layout was restored using its existing visual treatment; at 390px the panel stacks and the document stays 390px wide. The profile's desktop and mobile plates retain proportional full-frame images.
+
 ## 11 December 2026 refresh
 
 Published the nine-project archive and checked the live GitHub profile at 1280px and 390px. The new Lava Labs, AEGIS and STEPLOCK images loaded, with `picture` selecting the corresponding 800px mobile SVG sources at phone width. DOM checks reported no page-wide horizontal overflow at either width. The achievement table was then reduced to two columns for a narrower reading path. Existing native text and the nine complete original screenshot links remain accessible outside the artwork.

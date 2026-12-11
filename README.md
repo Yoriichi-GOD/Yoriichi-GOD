@@ -27,14 +27,14 @@ I’m **Saishreek Singh**, a founder and engineer building across artificial int
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/projects/lavalabs-mobile.svg">
-  <img src="assets/projects/lavalabs.svg" width="1600" alt="01 / LAVA LABS — Actual Scientific Noir Nepal investigation showing NASA POWER model-cell trends, uncertainty and source-linked analysis.">
+  <img src="assets/projects/lavalabs.svg" width="1600" alt="01 / LAVA LABS — 3D Nepal terrain, Sentinel-2 RGB imagery and a contextual flood-investigation query in the Scientific Noir workspace.">
 </picture>
 
 **[LAVA LABS](https://github.com/Yoriichi-GOD/LavaLabs)** — NASA Space Apps Global Nominee. A Scientific Noir Earth-system research workspace joining 42 years of NASA climate records with terrain, radar/optical observations, and four flood and drainage case studies. Explore DSM elevation, slope, HAND and NDVI with dates, coverage and downloadable evidence. The OBSCURA Atmospheric Lab has its own retained spectral-model experiments.
 
 [Open live workspace](https://yoriichi-god.github.io/LavaLabs/) · [Nepal investigation](https://yoriichi-god.github.io/LavaLabs/nepal/) · [Open full UI](assets/projects/lavalabs-ui.jpg) · [Methods and limits](https://github.com/Yoriichi-GOD/LavaLabs/blob/main/VERIFICATION.md)
 
-<sub>Actual public-page capture, 11 December 2026. NASA POWER / MERRA-2 model-cell data; source observations retain NASA, Copernicus and OpenStreetMap credits. DSM-derived layers do not establish a surveyed bare-earth DTM, physical drainage, damage or road closure. Lava Labs and SatQuery are separate projects with their own interfaces and scope.</sub>
+<sub>Terrain &amp; flood workspace captured 11 December 2026: 3D DSM, retained Sentinel-2 RGB and a contextual query. Copernicus and OpenStreetMap source credits apply; candidate intersections guide inspection. Lava Labs and SatQuery remain separate projects.</sub>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/projects/satquery-mobile.svg">
