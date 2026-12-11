@@ -1,5 +1,9 @@
 # Visual QA and closure record
 
+## Final project hierarchy — 11 December 2026
+
+The selected work follows the owner's final order: Lava Labs, STEPLOCK, REGULENS, SatQuery AI, Warscythe, REFLEX, GhostTrace, AEGIS and SatQuery Flood Lab. Desktop/mobile serial numbers and native descriptions follow the same sequence. Devfolio uses this sequence with balanced text descriptions and no embedded images; the earlier image-based Devfolio checkpoint below is superseded.
+
 ## Terrain screenshot replacement — 11 December 2026
 
 Replaced the Lava Labs trend screenshot with a fresh 1280 × 720 Terrain & flood capture showing the 3D DSM, complete RGB observation and contextual query together. The local query completed with two tools, reporting 3.61 ha of water candidates, one building intersection and 87.4 m of road intersections. The LavaLabs optical-panel layout was restored using its existing visual treatment; at 390px the panel stacks and the document stays 390px wide. The profile's desktop and mobile plates retain proportional full-frame images.

@@ -2,7 +2,7 @@
 
 ## 11 December 2026 refresh
 
-The archive now contains nine separately described projects in this order: Lava Labs, SatQuery AI, AEGIS, STEPLOCK, Warscythe, REGULENS, REFLEX, GhostTrace and SatQuery Flood Lab. The original design, complete-view screenshot treatment and responsive mobile plates are retained. Achievement sources and exact stages are recorded in [ACHIEVEMENTS.md](ACHIEVEMENTS.md). The older audit below remains a dated record; its private-REGULENS statements are superseded by the current public repository metadata.
+The archive now contains nine separately described projects in this order: Lava Labs, STEPLOCK, REGULENS, SatQuery AI, Warscythe, REFLEX, GhostTrace, AEGIS and SatQuery Flood Lab. The original design, complete-view screenshot treatment and responsive mobile plates are retained. Achievement sources and exact stages are recorded in [ACHIEVEMENTS.md](ACHIEVEMENTS.md). The older audit below remains a dated record; its private-REGULENS statements are superseded by the current public repository metadata.
 
 New public project sources: [LavaLabs](https://github.com/Yoriichi-GOD/LavaLabs), [AEGIS compact source](https://github.com/Yoriichi-GOD/AEGIS-submission), [STEPLOCK](https://github.com/Yoriichi-GOD/steplock). REGULENS is now public, as checked through the connected GitHub account on 11 December. The profile links its existing public reviewer guide and scorecard without transferring additional datasets.
 

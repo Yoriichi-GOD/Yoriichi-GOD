@@ -37,30 +37,8 @@ I’m **Saishreek Singh**, a founder and engineer building across artificial int
 <sub>Terrain &amp; flood workspace captured 11 December 2026: 3D DSM, retained Sentinel-2 RGB and a contextual query. Copernicus and OpenStreetMap source credits apply; candidate intersections guide inspection. Lava Labs and SatQuery remain separate projects.</sub>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/projects/satquery-mobile.svg">
-  <img src="assets/projects/satquery.svg" width="1600" alt="02 / SATQUERY AI — Earth observation. Ask about Earth. Inspect the answer. Actual public water-workspace specimen.">
-</picture>
-
-**[SATQUERY AI](https://github.com/Yoriichi-GOD/SATquery-AI)** — Inspectable satellite analysis: optical/SAR water pathways, multitemporal change, and a dedicated change-question specialist. Separate modality outputs and published controls make the result open to scrutiny. Local research prototype; model assets require provisioning.
-
-[Open full UI](https://raw.githubusercontent.com/Yoriichi-GOD/SATquery-AI/f5a5a5fb2af8466a304911e462ecfae305f09b6b/docs/images/workspace-water-dark.png) · [Reviewer walkthrough](https://github.com/Yoriichi-GOD/SATquery-AI/blob/main/docs/REVIEWER_GUIDE.md) · [Recorded evaluation](https://github.com/Yoriichi-GOD/SATquery-AI/blob/main/docs/CDVQA_FINAL_REPORT.md)
-
-<sub>Water specimen: Sen1Floods11 / Cloud to Street; modified Copernicus Sentinel data. Predicted coverage is not accuracy. [Visual sources](docs/CONTENT_PROVENANCE.md#visual-sources).</sub>
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/projects/aegis-mobile.svg">
-  <img src="assets/projects/aegis.svg" width="1600" alt="03 / AEGIS — Actual completed Qwen operator run with tool calls, committed fictional effects and a verified receipt chain.">
-</picture>
-
-**[AEGIS](https://github.com/Yoriichi-GOD/AEGIS-submission)** — A local laboratory for controlling an AI agent's tool actions. Server-owned grants, exact approvals and a deterministic dispatcher govern seven fictional tools. Scripted comparisons and optional Qwen/Gemini operators expose proposals, committed state changes and redacted receipts through the Citadel interface.
-
-[Recorded web preview](https://aegis-three-topaz.vercel.app/) · [Open full UI](assets/projects/aegis-ui.png) · [Reviewer walkthrough](https://github.com/Yoriichi-GOD/AEGIS-submission/blob/main/docs/REVIEWER_GUIDE.md) · [Source archive](https://github.com/Yoriichi-GOD/AEGIS)
-
-<sub>The web preview displays saved evidence; the full gateway runs locally. Screenshot: actual CPU-backed Qwen run on fictional records and tools. Supercell fan artwork retains its own terms. Real external-system security efficacy remains unmeasured.</sub>
-
-<picture>
   <source media="(max-width: 600px)" srcset="assets/projects/steplock-mobile.svg">
-  <img src="assets/projects/steplock.svg" width="1600" alt="04 / STEPLOCK — Actual Procedure Studio showing an observed PASS on a visibly watermarked synthetic assembly fixture.">
+  <img src="assets/projects/steplock.svg" width="1600" alt="02 / STEPLOCK — Actual Procedure Studio showing an observed PASS on a visibly watermarked synthetic assembly fixture.">
 </picture>
 
 **[STEPLOCK](https://github.com/Yoriichi-GOD/steplock)** — A second-place hackathon project that checks tagged component placement and assembly order from actual pixels. OpenCV marker decoding, board calibration and temporal constraints keep advisories attached to source frames. Its optional Nemotron evidence agent explains retained findings while the procedure engine controls the verdict.
@@ -68,6 +46,26 @@ I’m **Saishreek Singh**, a founder and engineer building across artificial int
 [Open full UI](assets/projects/steplock-ui.png) · [Run locally](https://github.com/Yoriichi-GOD/steplock#run-locally) · [Measured evidence](https://github.com/Yoriichi-GOD/steplock#measured-evaluation) · [NVIDIA / Nebius extension](https://github.com/Yoriichi-GOD/steplock/blob/main/docs/NVIDIA_NEBIUS_INTEGRATION.md)
 
 <sub>Actual application capture on generated fixture pixels, visibly labeled synthetic. Advisory only; physical webcam validation and factory safety remain unestablished.</sub>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/projects/regulens-mobile.svg">
+  <img src="assets/projects/regulens.svg" width="1600" alt="03 / REGULENS — Complete actual Pixel Noir dashboard showing the archive scene and preliminary review operations on fictional demo records.">
+</picture>
+
+**[REGULENS](https://github.com/Yoriichi-GOD/REGULENS) · SIH26261** — Institutional-document scrutiny through extraction, evidence-linked findings, and reasoned human review. Findings link back to supporting documents. Simulation rules support preliminary review; final authority stays human. The source and reviewer guide are now public.
+
+[Open full UI](assets/projects/regulens-ui.webp) · [Reviewer guide](https://github.com/Yoriichi-GOD/REGULENS/blob/main/docs/REVIEWER_GUIDE.md) · <sub>Actual dashboard with fictional demo records.</sub>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/projects/satquery-mobile.svg">
+  <img src="assets/projects/satquery.svg" width="1600" alt="04 / SATQUERY AI — Earth observation. Ask about Earth. Inspect the answer. Actual public water-workspace specimen.">
+</picture>
+
+**[SATQUERY AI](https://github.com/Yoriichi-GOD/SATquery-AI)** — Inspectable satellite analysis: optical/SAR water pathways, multitemporal change, and a dedicated change-question specialist. Separate modality outputs and published controls make the result open to scrutiny. Local research prototype; model assets require provisioning.
+
+[Open full UI](https://raw.githubusercontent.com/Yoriichi-GOD/SATquery-AI/f5a5a5fb2af8466a304911e462ecfae305f09b6b/docs/images/workspace-water-dark.png) · [Reviewer walkthrough](https://github.com/Yoriichi-GOD/SATquery-AI/blob/main/docs/REVIEWER_GUIDE.md) · [Recorded evaluation](https://github.com/Yoriichi-GOD/SATquery-AI/blob/main/docs/CDVQA_FINAL_REPORT.md)
+
+<sub>Water specimen: Sen1Floods11 / Cloud to Street; modified Copernicus Sentinel data. Predicted coverage is not accuracy. [Visual sources](docs/CONTENT_PROVENANCE.md#visual-sources).</sub>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/projects/warscythe-mobile.svg">
@@ -79,17 +77,8 @@ I’m **Saishreek Singh**, a founder and engineer building across artificial int
 [Open full UI](assets/projects/warscythe-ui.webp) · [Source and architecture](https://github.com/Yoriichi-GOD/warscythe#engineering--architecture) · [Sync implementation](https://github.com/Yoriichi-GOD/warscythe/blob/main/supabase/migrations/20260719_warscythe_sync_v2.sql)
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/projects/regulens-mobile.svg">
-  <img src="assets/projects/regulens.svg" width="1600" alt="06 / REGULENS — Complete actual Pixel Noir dashboard showing the archive scene and preliminary review operations on fictional demo records.">
-</picture>
-
-**[REGULENS](https://github.com/Yoriichi-GOD/REGULENS) · SIH26261** — Institutional-document scrutiny through extraction, evidence-linked findings, and reasoned human review. Findings link back to supporting documents. Simulation rules support preliminary review; final authority stays human. The source and reviewer guide are now public.
-
-[Open full UI](assets/projects/regulens-ui.webp) · [Reviewer guide](https://github.com/Yoriichi-GOD/REGULENS/blob/main/docs/REVIEWER_GUIDE.md) · <sub>Actual dashboard with fictional demo records.</sub>
-
-<picture>
   <source media="(max-width: 600px)" srcset="assets/projects/reflex-mobile.svg">
-  <img src="assets/projects/reflex.svg" width="1600" alt="07 / REFLEX — Complete user-selected inspection UI: source photograph, anomaly heatmap, overlay, measured score, and human-review context.">
+  <img src="assets/projects/reflex.svg" width="1600" alt="06 / REFLEX — Complete user-selected inspection UI: source photograph, anomaly heatmap, overlay, measured score, and human-review context.">
 </picture>
 
 **[REFLEX](https://github.com/Yoriichi-GOD/REFLEX)** — Visual anomaly inspection with normal references, heatmaps, and retained human review. Adaptive experiments preserve missed defects and false alerts alongside improvements. Hosted v1 is a demonstration; v2 remains held locally. Neither is a factory safety system.
@@ -100,12 +89,23 @@ I’m **Saishreek Singh**, a founder and engineer building across artificial int
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/projects/ghosttrace-mobile.svg">
-  <img src="assets/projects/ghosttrace.svg" width="1600" alt="08 / GHOSTTRACE — Privacy engineering. Follow what deletion left behind. Complete actual investigation UI on an authored synthetic case, on desktop and mobile.">
+  <img src="assets/projects/ghosttrace.svg" width="1600" alt="07 / GHOSTTRACE — Privacy engineering. Follow what deletion left behind. Complete actual investigation UI on an authored synthetic case, on desktop and mobile.">
 </picture>
 
 **[GHOSTTRACE](https://github.com/Yoriichi-GOD/GhostTrace)** — A read-only deletion audit connecting identity history, cutoff-aware evidence, and policy-driven findings. One Python auditor powers CLI and dashboard, with masked sources and reviewable recommendations. Local prototype; it never executes deletions or certifies compliance.
 
 [Open full UI](https://raw.githubusercontent.com/Yoriichi-GOD/GhostTrace/c827b06d9310c872e1334ed34a99dfb529f97e57/docs/media/investigation-overview.png) · [Follow an investigation](https://github.com/Yoriichi-GOD/GhostTrace/blob/main/docs/REVIEWER_GUIDE.md) · [Evaluation and limitations](https://github.com/Yoriichi-GOD/GhostTrace/blob/main/code/evaluation/evaluation_report.md)
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/projects/aegis-mobile.svg">
+  <img src="assets/projects/aegis.svg" width="1600" alt="08 / AEGIS — Actual completed Qwen operator run with tool calls, committed fictional effects and a verified receipt chain.">
+</picture>
+
+**[AEGIS](https://github.com/Yoriichi-GOD/AEGIS-submission)** — A local laboratory for controlling an AI agent's tool actions. Server-owned grants, exact approvals and a deterministic dispatcher govern seven fictional tools. Scripted comparisons and optional Qwen/Gemini operators expose proposals, committed state changes and redacted receipts through the Citadel interface.
+
+[Recorded web preview](https://aegis-three-topaz.vercel.app/) · [Open full UI](assets/projects/aegis-ui.png) · [Reviewer walkthrough](https://github.com/Yoriichi-GOD/AEGIS-submission/blob/main/docs/REVIEWER_GUIDE.md) · [Source archive](https://github.com/Yoriichi-GOD/AEGIS)
+
+<sub>The web preview displays saved evidence; the full gateway runs locally. Screenshot: actual CPU-backed Qwen run on fictional records and tools. Supercell fan artwork retains its own terms. Real external-system security efficacy remains unmeasured.</sub>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/projects/flood-lab-mobile.svg">

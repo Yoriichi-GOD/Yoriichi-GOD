@@ -6,13 +6,13 @@
   "missing_local_references": [],
   "project_order": [
     "lavalabs",
-    "satquery",
-    "aegis",
     "steplock",
-    "warscythe",
     "regulens",
+    "satquery",
+    "warscythe",
     "reflex",
     "ghosttrace",
+    "aegis",
     "flood-lab"
   ],
   "responsive_svg_plates": 18,
