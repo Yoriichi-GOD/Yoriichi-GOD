@@ -1,5 +1,11 @@
 # Visual QA and closure record
 
+## Achievement artwork refinement — 11 December 2026
+
+Replaced the native achievement table with desktop (1600 × 990) and mobile (800 × 1720) SVG artwork using the existing archive palette, outlined fonts and geometric instrument motif. All nine achievements are retained at their existing stages. CYPHER and Digiweek remain distinct entries. The README's visible achievement-source link and explanatory note were removed at the owner's request. The section heading and navigation anchor remain unchanged; the image alternative contains every achievement.
+
+The local desktop and 390px phone renders were visually inspected: the correct responsive image loads, lettering fits, and the phone document stays 390px wide. The design scan returned no findings. Project assets and the text-only Devfolio page are outside this change.
+
 ## Final project hierarchy — 11 December 2026
 
 The selected work follows the owner's final order: Lava Labs, STEPLOCK, REGULENS, SatQuery AI, Warscythe, REFLEX, GhostTrace, AEGIS and SatQuery Flood Lab. Desktop/mobile serial numbers and native descriptions follow the same sequence. Devfolio uses this sequence with balanced text descriptions and no embedded images; the earlier image-based Devfolio checkpoint below is superseded.

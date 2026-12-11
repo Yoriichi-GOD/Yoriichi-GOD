@@ -290,6 +290,62 @@ def identities():
     s=line(0,24,1600,24,P['rule'])+rect(0,21,110,6,P['gold'])+text('THE RECORD CONTINUES',1180,14,14,'mono',P['slate'],1)
     write('dividers/archive-rule.svg',1600,34,'The record continues',s)
 
+def achievements(mobile=False):
+    """An honours ledger in the archive's established engraved visual system."""
+    w,h=(800,1720) if mobile else (1600,990)
+    s=frame(w,h,20 if mobile else 24)
+    gold=P['gold']; ivory=P['ivory']; muted='#B7AE9E'
+    if mobile:
+        s+=text('NASA Space Apps Challenge 2026',48,79,34,'sans',ivory)
+        s+=lines_text(['Global','Nominee'],48,175,90,'serif',gold,leading=86)
+        s+=text('LAVA LABS',51,321,27,'sans',ivory,2)
+        s+=instrument(655,225,69,.5)
+        s+=line(48,365,752,365,P['rule'])
+    else:
+        s+=text('Global Nominee',62,142,99,'serif',gold)
+        s+=text('NASA Space Apps Challenge 2026',67,207,39,'sans',ivory)
+        s+=text('LAVA LABS',69,258,25,'sans',muted,2)
+        s+=instrument(1374,168,103,.65)
+        s+=line(64,307,1536,307,P['rule'])
+    entries=[
+        ('2nd',['YMCA CYPHER'], '2026 · STEPLOCK'),
+        ('2nd',['Digiweek'], '2026'),
+        ('Top 8',['Clash of Commits'], '2026 · VIT Chennai'),
+        ('4th',['Jaypee Hackathon'], '2026'),
+        ('12th',['Multimodal AI Hackathon'], '2026'),
+        ('Gold',['World Robot Olympiad'], 'India · 2022'),
+    ]
+    for i,(rank,names,detail) in enumerate(entries):
+        if mobile:
+            x=48; y=397+i*145; event_x=249; rule_end=752
+            rank_size=75 if rank!='Top 8' else 62
+            s+=text(rank,x,y+69,rank_size,'serif',gold)
+            s+=text(names[0],event_x,y+42,31,'sans',ivory)
+            s+=text(detail,event_x,y+88,27,'sans',muted)
+            assert width(names[0],31)<w-event_x-44
+            s+=line(x,y+120,rule_end,y+120,P['rule'])
+        else:
+            x=66+(i%2)*760; y=340+(i//2)*143
+            s+=text(rank,x,y+65,78 if rank!='Top 8' else 65,'serif',gold)
+            s+=text(names[0],x+217,y+35,32,'sans',ivory)
+            s+=text(detail,x+217,y+79,26,'sans',muted)
+            assert width(names[0],32)<480
+            s+=line(x,y+113,x+681,y+113,P['rule'])
+    if mobile:
+        s+=text('Accepted',48,1355,45,'serif',gold)
+        s+=lines_text(['ETHChiangmai & Longevity','Hackathon 2026 · Thailand'],48,1415,34,'sans',ivory,leading=49)
+        s+=line(48,1510,752,1510,P['rule'])
+        s+=text('Team accepted',48,1577,45,'serif',gold)
+        s+=text('DevNexus 2.0',48,1645,41,'sans',ivory)
+    else:
+        s+=text('Accepted',66,850,45,'serif',gold)
+        s+=text('ETHChiangmai & Longevity',66,908,33,'sans',ivory)
+        s+=text('Hackathon 2026 · Thailand',66,952,28,'sans',muted)
+        s+=text('Team accepted',826,850,45,'serif',gold)
+        s+=text('DevNexus 2.0',826,913,41,'sans',ivory)
+    write('achievements'+('-mobile' if mobile else '')+'.svg',w,h,
+          'Achievements and selections. NASA Space Apps Global Nominee; six competition honours; ETHChiangmai acceptance; DevNexus team acceptance.',s)
+
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('--font-dir',type=Path,required=True);ap.add_argument('--sources',type=Path,required=True)
     args=ap.parse_args();SOURCES=args.sources
@@ -297,5 +353,5 @@ if __name__=='__main__':
         FONTS[key]=TTFont(args.font_dir/name)
     hero();hero(True)
     for p in PROJECTS:plate(p);plate(p,True)
-    identities()
-    print('Authored 28 self-contained SVG assets. All display glyphs are outlines.')
+    identities();achievements();achievements(True)
+    print('Authored 30 self-contained SVG assets. All display glyphs are outlines.')

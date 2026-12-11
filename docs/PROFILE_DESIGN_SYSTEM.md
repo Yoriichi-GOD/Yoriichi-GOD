@@ -2,7 +2,7 @@
 
 ## December refresh
 
-The 11 December 2026 refresh keeps this visual system and expands the project sequence to nine: Lava Labs, STEPLOCK, REGULENS, SatQuery AI, Warscythe, REFLEX, GhostTrace, AEGIS and SatQuery Flood Lab. A compact native Markdown achievement table follows the identity and introduction. Each project keeps paired desktop/mobile artwork and a complete original screenshot link. REGULENS is now public. The original six-project plan below documents the October design checkpoint.
+The 11 December 2026 refresh keeps this visual system and expands the project sequence to nine: Lava Labs, STEPLOCK, REGULENS, SatQuery AI, Warscythe, REFLEX, GhostTrace, AEGIS and SatQuery Flood Lab. A responsive engraved honours panel follows the identity and introduction: the NASA nomination leads, competition placements occupy a ruled ledger, and acceptances close the composition. It shares the established charcoal, ivory, antique gold, outlined type and instrument motif. All nine achievements also appear in the image's accessible text. Each project keeps paired desktop/mobile artwork and a complete original screenshot link. REGULENS is now public. The original six-project plan below documents the October design checkpoint.
 
 Saishreek Singh / Yoriichi-GOD. An original personal identity composed for GitHub's real Markdown constraints. The person is the organizing idea; the projects keep their own identities.
 

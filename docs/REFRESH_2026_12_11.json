@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
   "scope": "Documentation and presentation assets only",
-  "local_references": 39,
-  "unique_local_references": 37,
+  "local_references": 40,
+  "unique_local_references": 38,
   "missing_local_references": [],
   "project_order": [
     "lavalabs",
