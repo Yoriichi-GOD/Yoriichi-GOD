@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-11",
+  "scope": "Documentation and presentation assets only",
+  "local_references": 39,
+  "unique_local_references": 37,
+  "missing_local_references": [],
+  "project_order": [
+    "lavalabs",
+    "satquery",
+    "aegis",
+    "steplock",
+    "warscythe",
+    "regulens",
+    "reflex",
+    "ghosttrace",
+    "flood-lab"
+  ],
+  "responsive_svg_plates": 18,
+  "screenshot_originals": [
+    {
+      "path": "assets/projects/lavalabs-ui.jpg",
+      "sha256": "15df38337912736b7df4ef0f926512ee9686a223589b708eae0486dd5a473b10",
+      "dimensions": [
+        1111,
+        720
+      ]
+    },
+    {
+      "path": "assets/projects/aegis-ui.png",
+      "sha256": "73dfedd6cad9ab93cc06265c39bbfd09fa279673e4c2fd506fc422ca0617e70b",
+      "dimensions": [
+        1152,
+        1129
+      ]
+    },
+    {
+      "path": "assets/projects/steplock-ui.png",
+      "sha256": "51bae5c0afc97bcd12366be019b1fb71bfba9680d01a5b852c947672be732dee",
+      "dimensions": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "tests_rerun": "No application or model tests; no runtime code changed",
+  "browser_checks": "See docs/VISUAL_QA.md for the dated live rendering check"
+}

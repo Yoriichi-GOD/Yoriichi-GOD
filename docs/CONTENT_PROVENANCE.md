@@ -1,5 +1,25 @@
 # Content provenance
 
+## 11 December 2026 refresh
+
+The archive now contains nine separately described projects in this order: Lava Labs, SatQuery AI, AEGIS, STEPLOCK, Warscythe, REGULENS, REFLEX, GhostTrace and SatQuery Flood Lab. The original design, complete-view screenshot treatment and responsive mobile plates are retained. Achievement sources and exact stages are recorded in [ACHIEVEMENTS.md](ACHIEVEMENTS.md). The older audit below remains a dated record; its private-REGULENS statements are superseded by the current public repository metadata.
+
+New public project sources: [LavaLabs](https://github.com/Yoriichi-GOD/LavaLabs), [AEGIS compact source](https://github.com/Yoriichi-GOD/AEGIS-submission), [STEPLOCK](https://github.com/Yoriichi-GOD/steplock). REGULENS is now public, as checked through the connected GitHub account on 11 December. The profile links its existing public reviewer guide and scorecard without transferring additional datasets.
+
+New screenshot inputs:
+
+| Asset | Source and treatment |
+| --- | --- |
+| `lavalabs-ui.jpg` | Fresh capture of the loaded public Nepal investigation, 11 December 2026, 1111 × 720. NASA POWER / MERRA-2 data; no image editing. Local source copied byte-for-byte into the profile and LavaLabs README. |
+| `aegis-ui.png` | Public AEGIS `docs/github/screenshots/02_local_operator.png`, 1152 × 1129. Actual completed Qwen run, fictional records/tools, restored receipt and chain verification. Existing capture manifest provides the source hash. |
+| `steplock-ui.png` | Public STEPLOCK `screenshots/readme/studio-native.png`, 1920 × 1080. Actual browser capture of the REQUIEM UI on visibly watermarked synthetic fixture pixels. Existing project capture provenance applies. |
+
+All three originals remain byte-preserved in this repository. Their SVG plates embed proportional WebP copies produced by the existing asset tooling; they do not invent or repaint product content. [Refresh verification and hashes](REFRESH_2026_12_11.json). Lava Labs retains a separate identity and interface from SatQuery. Its use of earlier terrain/Flood Lab research is disclosed in the project README.
+
+The AEGIS public page is a saved-evidence preview. Live gateway effects and optional Qwen/Gemini execution require the local application. No new benchmark, physical-camera experiment or model call was run for this documentation update.
+
+## Historical October audit
+
 Verified for this profile on **27 October 2026**. Repository metadata, public README/structure, selected source files, presentation material, evaluation reports and screenshot provenance were inspected. Measurements below were read and cross-checked against project records; models and product test suites were not rerun for this profile.
 
 ## Identity and positioning
