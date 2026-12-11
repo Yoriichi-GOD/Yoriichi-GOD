@@ -5,8 +5,8 @@ Updated 11 December 2026. Placements and nominations below were supplied by Sais
 | Recognition | Source and exact scope |
 | --- | --- |
 | NASA Space Apps Challenge 2026 Global Nominee — Lava Labs | Explicit owner confirmation in this update and existing Devfolio record. Global nomination advances a project to global judging; it is distinct from a global finalist or winner award. [Official stages](https://www.spaceappschallenge.org/2026/awards/). |
-| YMCA CYPHER 2026, second place — STEPLOCK | Owner's result announcement and existing Devfolio record. |
-| Digiweek 2026, second place | Retained as a separate label from the owner's existing Devfolio record. CYPHER and Digiweek naming may refer to related event programming; no total number of independent wins is inferred. |
+| YMCA CYPHER 2026, second place — STEPLOCK | Owner's result announcement and existing Devfolio record. The owner confirmed CYPHER and Digiweek were two separate events at the same venue, with a separate certificate for each. |
+| Digiweek 2026, second place — STEPLOCK | Owner's confirmation and existing Devfolio record. A second, distinct runner-up finish at the same venue, with its own certificate. |
 | Clash of Commits 2026, Top 8 | Existing owner-authored Devfolio result. Organizer emails of 30 November and 2 December separately confirm offline shortlisting at VIT Chennai; they do not establish the later final rank. |
 | Jaypee Hackathon 2026, fourth place | Existing owner-authored Devfolio result. |
 | Multimodal AI Hackathon 2026, twelfth place | Existing owner-authored Devfolio result. |
